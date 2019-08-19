@@ -1,5 +1,7 @@
 # Políticas de Depósito
 
+## Para OTA_HOTELAvailRS
+
 ***
 As políticas de depósito estão em **OTA_HotelAvailRS** para permitir saber que tipo de depósito é permitido para reservas.
 Só serão aceitos depósitos que são validos para o plano de tarifas solicitado.
@@ -7,7 +9,7 @@ Só serão aceitos depósitos que são validos para o plano de tarifas solicitad
 
 ![Diagrama de Classes](https://github.com/angelicaflausino/omnibees/blob/master/1.png)
 
-## Exemplo XML
+### Exemplo XML
 
 `<Guarantees>
  <Guarantee>
@@ -45,7 +47,7 @@ Só serão aceitos depósitos que são validos para o plano de tarifas solicitad
  </Guarantee>
  </Guarantees> `
 
-## Exemplo JSON
+### Exemplo JSON
 
 `{
    "Guarantee": {
@@ -80,5 +82,53 @@ Só serão aceitos depósitos que são validos para o plano de tarifas solicitad
          ]
       },
       "Start": "2015-06-19T00:00:00"
+   }
+}`
+
+## Para OTA_HotelResRQ
+
+Ao enviar um pedido de reserva, a mensagem tem de ser preenchuda com garantias **RatePlan** de acordo com a política de depósito devolvido em **OTA_HotelAvailResp**
+As informações das garantias de depósitos que são desejadas na busca devem ser enviadas no objeto **DepositPayments**
+> O pagamento do depósito deve ser enviado em cada objeto **Roomstay**
+
+### Exemplo XML
+
+`<RoomStaysType>
+ <RoomStays>
+ <RoomStay>
+ <Guarantees>
+ <Guarantee>
+ <GuaranteesAcceptedType>
+ <GuaranteesAccepted>
+ <GuaranteeAccepted>
+ <GuaranteeID>Company Name</GuaranteeID>
+ <GuaranteeTypeCode>CompanyNameOrAddress</GuaranteeTypeCode>
+ </GuaranteeAccepted>
+ </GuaranteesAccepted>
+ </GuaranteesAcceptedType>
+ </Guarantee>
+ </Guarantees>
+ </RoomStay>
+ </RoomStays>
+</RoomStaysType> `
+
+### Exemplo JSON
+
+`{
+   "RoomStays": {
+      "RoomStay": {
+         "Guarantees": {
+            "Guarantee": {
+               "GuaranteesAcceptedType": {
+                  "GuaranteesAccepted": {
+                     "GuaranteeAccepted": {
+                        "GuaranteeID": "Company Name",
+                        "GuaranteeTypeCode": "CompanyNameOrAddress"
+                     }
+                  }
+               }
+            }
+         }
+      }
    }
 }`
