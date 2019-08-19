@@ -66,25 +66,7 @@ xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
 ### Por UID de cidade
 
-`<OTA_HotelSearchRQ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-xmlns:xsd="http://www.w3.org/2001/XMLSchema">
- <Criteria>
- <Criterion>
- <Address>
- <CityCode>509072</CityCode>
- <CountryCode>157</CountryCode>
- <StateProvCode>3017993</StateProvCode>
- </Address>
- </Criterion>
- </Criteria>
- <EchoToken>7955c0a0-2672-4690-ba8e-e73e2e64857b</EchoToken>
- <MaxResponses xsi:nil="true" />
- <PageNumber xsi:nil="true" />
- <PrimaryLangID>en</PrimaryLangID>
- <Target>Test</Target>
- <TimeStamp>2014-03-26T11:07:56.1859062Z</TimeStamp>
- <Version>1</Version>
-</OTA_HotelSearchRQ>`
+`<OTA_HotelSearchRQ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><Criteria> <Criterion><Address><CityCode>509072</CityCode><CountryCode>157</CountryCode><StateProvCode>3017993</StateProvCode></Address></Criterion> </Criteria> <EchoToken>7955c0a0-2672-4690-ba8e-e73e2e64857b</EchoToken> <MaxResponses xsi:nil="true" /> <PageNumber xsi:nil="true" /> <PrimaryLangID>en</PrimaryLangID> <Target>Test</Target> <TimeStamp>2014-03-26T11:07:56.1859062Z</TimeStamp> <Version>1</Version> </OTA_HotelSearchRQ>`
 
 ### Por código IATA
 
@@ -104,33 +86,14 @@ xmlns:xsd="http://www.w3.org/2001/XMLSchema">
  <PageNumber>1</PageNumber>
  <PrimaryLangID>en</PrimaryLangID>
  <Target>Test</Target>
- <TimeStamp>2013-07-10T13:23:34.5375243Z</TimeStamp>
+<TimeStamp>2013-07-10T13:23:34.5375243Z</TimeStamp>
  <Version>1</Version>
-</OTA_HotelSearchRQ> `
+</OTA_HotelSearchRQ>`
 
 ### Busca com códigos de País/Estado/Cidade/Zona
 
-`<?xml version="1.0" encoding="utf-8"?>
-<OTA_HotelSearchRQ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-xmlns:xsd="http://www.w3.org/2001/XMLSchema">
- <Criteria>
- <Criterion>
- <Address>
- <CityCode>509072</CityCode>
- <CountryCode>157</CountryCode>
- <StateProvCode>3017993</StateProvCode>
- <ZoneCode>5588584</ZoneCode>
- </Address>
- </Criterion>
- </Criteria>
- <EchoToken>29523f10-eef8-4811-8cd4-85b2eb09c2ca</EchoToken>
- <MaxResponses>50</MaxResponses>
- <PageNumber>1</PageNumber>
- <PrimaryLangID>en</PrimaryLangID>
- <Target>Test</Target>
- <TimeStamp>2013-07-10T13:30:18.6129035Z</TimeStamp>
- <Version>1</Version>
-</OTA_HotelSearchRQ>`
+`<?xml version="1.0" encoding="utf-8"?> <OTA_HotelSearchRQ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">  <Criteria>  <Criterion>  <Address>  <CityCode>509072</CityCode>  <CountryCode>157</CountryCode>  <StateProvCode>3017993</StateProvCode>  <ZoneCode>5588584</ZoneCode>  </Address>  </Criterion>  </Criteria>  <EchoToken>29523f10-eef8-4811-8cd4-85b2eb09c2ca</EchoToken>  <MaxResponses>50</MaxResponses>  <PageNumber>1</PageNumber>  <PrimaryLangID>en</PrimaryLangID>  <Target>Test</Target>  <TimeStamp>2013-07-10T13:30:18.6129035Z</TimeStamp>  <Version>1</Version> </OTA_HotelSearchRQ>`
+
 
 ### Todos os hotéis da base de dados
 
