@@ -1,4 +1,4 @@
-# Pesquisa de Hotéis
+# OTA_HotelSearchRQ - Pesquisa de Hotéis
 Fornece informações sobre hotéis ativos. Essas informações incluem endereço, contatos, classificação, políticas de check-in e check-out, geolocalização, facilidades do quarto e do hotel.
 
 > É possível solicitar a pesquisa com páginação ou sem paginação. Para paginar basta preencher o número de página e o tamanho que é necessário para a busca. Caso não há a necessidade de páginação a informação poderá ser passada como nula.
