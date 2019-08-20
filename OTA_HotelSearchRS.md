@@ -1,4 +1,4 @@
-# OTA_HotelSearchRS 
+# OTA_HotelSearchRS - Resultado da Pesquisa
 
 ***
 ### Regras Gerais
