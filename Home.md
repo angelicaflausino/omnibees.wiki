@@ -15,10 +15,10 @@ Documentação Omnibees.
 
 ## Mensagens
 1. Busca Hotéis
-   *  [Descrição](https://github.com/angelicaflausino/omnibees/wiki/Disponibilidade-e-Pre%C3%A7os-dos-Servi%C3%A7os)
    * [OTA_HotelSearchRQ](https://github.com/angelicaflausino/omnibees/wiki/OTA_HotelSearchRQ)
    * [OTA_HotelSearchRS](https://github.com/angelicaflausino/omnibees/wiki/OTA_HotelSearchRS)
 2. Busca de Disponibilidade e Preços
+   * [Descrição](https://github.com/angelicaflausino/omnibees/wiki/Disponibilidade-e-Pre%C3%A7os-dos-Servi%C3%A7os)
    * [OTA_HotelAvailRQ](https://github.com/angelicaflausino/omnibees/wiki/OTA_HotelAvailRQ)
    * OTA_HotelAvailRS
 3. Informações descritivas dos hóteis
