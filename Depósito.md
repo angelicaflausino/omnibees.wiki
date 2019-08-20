@@ -1,6 +1,6 @@
 # Políticas de Depósito
 
-## Para OTA_HOTELAvailRS
+## Para OTA_HotelAvailRS
 
 ***
 As políticas de depósito estão em **OTA_HotelAvailRS** para permitir saber que tipo de depósito é permitido para reservas.
