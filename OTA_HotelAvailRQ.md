@@ -1,4 +1,4 @@
-# OTA_HotelAvailRQ
+# OTA_HotelAvailRQ - Pesquisa de Disponibilidade
 
 ***
 
